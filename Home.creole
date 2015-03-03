@@ -2,14 +2,14 @@
 
 Bestelboek is a simple tool to automate order inventory for any kind of store with uses a lot of data.
 
-Applications
+**Applications**
 
-[[|Clientwinlin]]desktop client for windows and linux written in lazarus
-[[|clientwince]]windows mobile client written in lazarus
+* [[|Clientwinlin]]desktop client for windows and linux written in lazarus
+* [[|clientwince]]windows mobile client written in lazarus
 
 
-Utils
+**Utils**
 
-[[|util_udf]]firebird udf written in lazarus
-[[|scanlib]]barcode scanner library for motorola devices written in lazarus
+* [[|util_udf]]firebird udf written in lazarus
+* [[|scanlib]]barcode scanner library for motorola devices written in lazarus
 
