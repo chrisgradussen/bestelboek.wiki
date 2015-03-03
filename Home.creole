@@ -13,3 +13,4 @@ Bestelboek is a simple tool to automate order inventory for any kind of store wi
 * [[|util_udf]]firebird udf written in lazarus
 * [[|scanlib]]barcode scanner library for motorola devices written in lazarus
 
+[[https://github.com/chrisgradussen/bestelboek/wiki/Development-Environments|Development Environments]]
